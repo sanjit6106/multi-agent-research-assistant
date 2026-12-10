@@ -1,0 +1,8 @@
+
+pymupdf
+sentence-transformers
+faiss-cpu
+numpy
+rank-bm25
+fastapi
+uvicorn[standard]
